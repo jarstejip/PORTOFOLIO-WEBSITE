@@ -1,0 +1,612 @@
+/* Reset dan Variabel */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+:root {
+    --primary: #2c3e50;
+    --secondary: #3498db;
+    --accent: #e74c3c;
+    --light: #ecf0f1;
+    --dark: #2c3e50;
+    --shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    --transition: all 0.3s ease;
+}
+
+body {
+    line-height: 1.6;
+    color: #333;
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+    min-height: 100vh;
+}
+
+/* Header */
+header {
+    background-color: var(--primary);
+    padding: 1rem 0;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+    box-shadow: var(--shadow);
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+}
+
+nav ul li {
+    margin: 0 1.5rem;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    padding: 0.5rem 1rem;
+    border-radius: 25px;
+    transition: var(--transition);
+}
+
+nav ul li a:hover {
+    background-color: var(--secondary);
+}
+
+/* Main Content */
+h1 {
+    color: var(--primary);
+    margin: 2rem 0;
+    font-size: 2.5rem;
+    text-align: center;
+}
+
+h2 {
+    color: var(--primary);
+    margin-bottom: 1.5rem;
+    font-size: 2rem;
+    text-align: center;
+}
+
+/* Sections */
+section {
+    padding: 4rem 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Home Section */
+#home {
+    text-align: center;
+    background: white;
+    border-radius: 15px;
+    box-shadow: var(--shadow);
+    padding: 3rem 2rem;
+    margin: 2rem auto;
+}
+
+#home img {
+    border-radius: 50%;
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border: 4px solid var(--secondary);
+    margin: 1rem 0;
+}
+
+#home p {
+    font-size: 1.2rem;
+    color: var(--dark);
+    font-style: italic;
+}
+
+/* About Section */
+#about {
+    background: white;
+    border-radius: 15px;
+    box-shadow: var(--shadow);
+    padding: 3rem;
+    margin: 2rem auto;
+}
+
+#about p {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    text-align: center;
+}
+
+/* Portfolio Section */
+#portfolio {
+    background: white;
+    border-radius: 15px;
+    box-shadow: var(--shadow);
+    padding: 3rem 2rem;
+    margin: 2rem auto;
+}
+
+.portfolio-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.project {
+    background: var(--light);
+    border-radius: 10px;
+    padding: 1.5rem;
+    text-align: center;
+    transition: var(--transition);
+}
+
+.project:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.project img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 1rem;
+}
+
+.project h3 {
+    color: var(--primary);
+    margin-bottom: 0.5rem;
+}
+
+.project p {
+    color: #666;
+}
+
+/* Contact Section */
+#contact {
+    background: white;
+    border-radius: 15px;
+    box-shadow: var(--shadow);
+    padding: 3rem 2rem;
+    margin: 2rem auto;
+}
+
+.contact-form {
+    max-width: 600px;
+    margin: 0 auto 2rem;
+    background: var(--light);
+    padding: 2rem;
+    border-radius: 10px;
+}
+
+.form-group {
+    margin-bottom: 1.5rem;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 0.5rem;
+    color: var(--primary);
+    font-weight: 600;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 0.8rem;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    font-size: 1rem;
+    transition: var(--transition);
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: var(--secondary);
+}
+
+.form-group textarea {
+    resize: vertical;
+    min-height: 120px;
+}
+
+.submit-btn {
+    background: var(--secondary);
+    color: white;
+    border: none;
+    padding: 1rem 2rem;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: var(--transition);
+    width: 100%;
+}
+
+.submit-btn:hover {
+    background: var(--primary);
+    transform: translateY(-2px);
+}
+
+.contact-info {
+    text-align: center;
+    background: var(--light);
+    padding: 2rem;
+    border-radius: 10px;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.contact-info h3 {
+    color: var(--primary);
+    margin-bottom: 1rem;
+}
+
+.contact-info p {
+    margin-bottom: 0.8rem;
+    padding: 0.5rem;
+    background: white;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: var(--transition);
+}
+
+.contact-info p:hover {
+    background: var(--secondary);
+    color: white;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    nav ul {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    nav ul li {
+        margin: 0.5rem 0;
+    }
+    
+    section {
+        padding: 2rem 1rem;
+    }
+    
+    .portfolio-container {
+        grid-template-columns: 1fr;
+    }
+    
+    h1 {
+        font-size: 2rem;
+    }
+    
+    h2 {
+        font-size: 1.5rem;
+    }
+}
+
+/* Dark Mode Styles - Improved Text Visibility */
+body.dark-mode {
+    --primary: #bb86fc;
+    --secondary: #03dac6;
+    --accent: #cf6679;
+    --light: #1e1e1e;
+    --dark: #f5f5f5;
+    --text-primary: #ffffff;
+    --text-secondary: #e0e0e0;
+    --text-muted: #b0b0b0;
+    --gradient-light: linear-gradient(135deg, #121212 0%, #2d2d2d 100%);
+    background: var(--gradient-light);
+    color: var(--text-primary);
+}
+
+body.dark-mode section {
+    background: rgba(30, 30, 30, 0.95);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    color: var(--text-primary);
+}
+
+body.dark-mode h1,
+body.dark-mode h2,
+body.dark-mode h3 {
+    color: var(--text-primary);
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+body.dark-mode h1 {
+    background: linear-gradient(135deg, #bb86fc 0%, #03dac6 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+body.dark-mode h2::after {
+    background: linear-gradient(135deg, #bb86fc 0%, #03dac6 100%);
+}
+
+body.dark-mode p {
+    color: var(--text-secondary);
+    font-weight: 400;
+}
+
+body.dark-mode .project,
+body.dark-mode .contact-form,
+body.dark-mode .contact-info {
+    background: #2d2d2d;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+
+body.dark-mode .project h3 {
+    color: var(--primary);
+    font-weight: 600;
+}
+
+body.dark-mode .project p {
+    color: var(--text-secondary);
+    font-weight: 400;
+}
+
+body.dark-mode .form-group label {
+    color: var(--text-primary);
+    font-weight: 600;
+}
+
+body.dark-mode .form-group input,
+body.dark-mode .form-group textarea {
+    background: #1e1e1e;
+    border: 2px solid #444;
+    color: var(--text-primary);
+    font-weight: 400;
+}
+
+body.dark-mode .form-group input::placeholder,
+body.dark-mode .form-group textarea::placeholder {
+    color: #888;
+    font-weight: 400;
+}
+
+body.dark-mode .form-group input:focus,
+body.dark-mode .form-group textarea:focus {
+    border-color: var(--secondary);
+    background: #2d2d2d;
+    box-shadow: 0 0 0 3px rgba(3, 218, 198, 0.2);
+    color: var(--text-primary);
+}
+
+body.dark-mode .contact-info {
+    background: #2d2d2d;
+}
+
+body.dark-mode .contact-info h3 {
+    color: var(--text-primary);
+}
+
+body.dark-mode .contact-info p {
+    background: #1e1e1e;
+    color: var(--text-secondary);
+    font-weight: 500;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+body.dark-mode .contact-info p:hover {
+    background: linear-gradient(135deg, #bb86fc 0%, #03dac6 100%);
+    color: #121212;
+    font-weight: 600;
+    transform: translateX(10px);
+}
+
+body.dark-mode header {
+    background: rgba(30, 30, 30, 0.98);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(15px);
+}
+
+body.dark-mode nav ul li a {
+    color: var(--text-primary);
+    font-weight: 500;
+}
+
+body.dark-mode nav ul li a:hover {
+    color: #121212;
+    font-weight: 600;
+}
+
+body.dark-mode #about p {
+    color: var(--text-secondary);
+    font-weight: 400;
+    line-height: 1.8;
+}
+
+body.dark-mode #home p {
+    color: var(--text-secondary);
+    font-weight: 500;
+    font-style: italic;
+}
+
+body.dark-mode .submit-btn {
+    background: linear-gradient(135deg, #bb86fc 0%, #03dac6 100%);
+    color: #121212;
+    font-weight: 600;
+}
+
+body.dark-mode .submit-btn:hover {
+    background: linear-gradient(135deg, #03dac6 0%, #bb86fc 100%);
+    color: #121212;
+}
+
+/* Improved text contrast for all elements */
+body.dark-mode * {
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
+}
+
+body.dark-mode .project:hover {
+    transform: translateY(-10px) scale(1.02);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.4);
+}
+
+body.dark-mode section:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.4);
+}
+
+/* Dark Mode Toggle Button */
+.dark-mode-toggle {
+    position: fixed;
+    top: 100px;
+    right: 2rem;
+    width: 50px;
+    height: 50px;
+    border: none;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    cursor: pointer;
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.2rem;
+    transition: var(--transition);
+    box-shadow: var(--shadow);
+    border: 2px solid rgba(255, 255, 255, 0.1);
+}
+
+.dark-mode-toggle:hover {
+    transform: scale(1.1) rotate(15deg);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+}
+
+body.dark-mode .dark-mode-toggle {
+    background: linear-gradient(135deg, #bb86fc 0%, #03dac6 100%);
+    color: #121212;
+    border: 2px solid rgba(255, 255, 255, 0.2);
+}
+
+.dark-mode-toggle .light-mode-icon {
+    display: none;
+}
+
+body.dark-mode .dark-mode-toggle .dark-mode-icon {
+    display: none;
+}
+
+body.dark-mode .dark-mode-toggle .light-mode-icon {
+    display: block;
+}
+
+/* Progress Bar */
+.progress-bar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 0%;
+    height: 3px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    z-index: 1001;
+    transition: width 0.1s ease;
+}
+
+body.dark-mode .progress-bar {
+    background: linear-gradient(135deg, #bb86fc 0%, #03dac6 100%);
+}
+
+/* Improved focus states for accessibility */
+body.dark-mode a:focus,
+body.dark-mode button:focus,
+body.dark-mode input:focus,
+body.dark-mode textarea:focus {
+    outline: 2px solid var(--secondary);
+    outline-offset: 2px;
+}
+
+/* Better contrast for form labels and text */
+body.dark-mode .form-group label {
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.5);
+}
+
+body.dark-mode .contact-info p {
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.3);
+}
+
+/* Enhanced section backgrounds with better text contrast */
+body.dark-mode #home,
+body.dark-mode #about,
+body.dark-mode #portfolio,
+body.dark-mode #contact {
+    background: rgba(30, 30, 30, 0.95);
+    backdrop-filter: blur(10px);
+}
+
+/* Improved project card text visibility */
+body.dark-mode .project {
+    background: linear-gradient(145deg, #2d2d2d 0%, #252525 100%);
+}
+
+body.dark-mode .project h3 {
+    font-weight: 700;
+    letter-spacing: -0.5px;
+}
+
+body.dark-mode .project p {
+    font-weight: 400;
+    opacity: 0.9;
+}
+
+/* Responsive Dark Mode Toggle */
+@media (max-width: 768px) {
+    .dark-mode-toggle {
+        top: auto;
+        bottom: 1rem;
+        right: 1rem;
+        width: 45px;
+        height: 45px;
+        font-size: 1rem;
+    }
+    
+    body.dark-mode .dark-mode-toggle {
+        bottom: 1rem;
+    }
+}
+
+/* Smooth transitions for theme switching */
+body,
+section,
+.project,
+.contact-form,
+.contact-info,
+.form-group input,
+.form-group textarea,
+nav ul li a,
+h1, h2, h3,
+p {
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Additional improvements for specific text elements */
+body.dark-mode .portfolio-container .project:nth-child(odd) {
+    background: linear-gradient(145deg, #2d2d2d 0%, #323232 100%);
+}
+
+body.dark-mode .portfolio-container .project:nth-child(even) {
+    background: linear-gradient(145deg, #323232 0%, #2d2d2d 100%);
+}
+
+/* Ensure all text has proper contrast ratio */
+body.dark-mode * {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+/* Improved navigation text in dark mode */
+body.dark-mode nav ul li a {
+    font-weight: 600;
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.5);
+}
+
+body.dark-mode nav ul li a:hover {
+    text-shadow: none;
+}

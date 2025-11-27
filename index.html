@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portofolio Sederhana</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js"></script>
+  </head>
+  <body>
+    <center>
+      <h1>PORTOFOLIO SEDERHANA</h1>
+    </center>
+    <header>
+      <nav>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#portfolio">Portfolio</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+    
+    <section id="home">
+      <center>
+        <h2>Home</h2>
+        <img src="jz.jpg" alt="Profile Photo" width="310" height="225" />
+        <p>Fajar Kencana Mahardika a frontend beginner</p>
+      </center>
+    </section>
+    
+    <section id="about">
+      <center><h2>About Me</h2></center>
+      <p>
+        Halo nama saya Fajar Kencana Mahardika saya sering dipanggil Fajar,saya
+        berumur 16 tahun.Saya memiliki ketertarikan
+        kepada koding saat saya berumur 14 tahun,saya juga seorang front end
+        dengan skill basic berupa html,css,dan js.
+      </p>
+    </section>
+    
+    <section id="portfolio">
+      <center><h2>My Portfolio</h2></center>
+      <div>
+        <div>
+          <img src="jasjok.png" alt="Project 1" width="300" height="200" />
+          <h3>Project 1</h3>
+          <p>ini adalah projek pembuatan website joki game</p>
+        </div>
+        <div>
+          <img src="destination.png" alt="Project 2" width="300" height="200" />
+          <h3>Project 2</h3>
+          <p>ini adalah projek website rekomendasi wisata Kediri</p>
+        </div>
+    </section>
+    
+    <section id="contact">
+      <center><h2>Contact Me</h2></center>
+      <form>
+        <div>
+          <label for="name">Name:</label><br>
+          <input type="text" id="name" name="name" required>
+        </div>
+        <br>
+        <div>
+          <label for="email">Email:</label><br>
+          <input type="email" id="email" name="email" required>
+        </div>
+        <br>
+        <div>
+          <label for="message">Message:</label><br>
+          <textarea id="message" name="message" rows="5" required></textarea>
+        </div>
+        <br>
+        <div>
+          <button type="submit">Send Message</button>
+        </div>
+      </form>
+      <br>
+      <div>
+        <h3>Contact Information</h3>
+        <p>Email: fajardika27654@gmail.com</p>
+        <p>Phone: 0815-1577-9040</p>
+        <p>Location: Kediri, Indonesia</p>
+      </div>
+    </section>
+
+    <script>
+      // Alert saat halaman dimuat
+      window.onload = function() {
+          alert("Selamat datang di Portfolio Fajar Kencana Mahardika!");
+      };
+
+      // Alert saat form dikirim
+      document.querySelector('form').addEventListener('submit', function(e) {
+          e.preventDefault();
+          alert('Terima kasih! Pesan Anda telah dikirim. Saya akan membalas segera.');
+          this.reset();
+      });
+    </script>
+  </body>
+</html>
